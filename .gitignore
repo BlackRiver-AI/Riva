@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+
+# Local model weights (download instructions in models/kokoro/README.md)
+models/kokoro/*
+!models/kokoro/README.md
+
+# Runtime files and caches
+*.log
+*.sock
+.cache/

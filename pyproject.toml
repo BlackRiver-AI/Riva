@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riva"
+version = "0.3.0"
+description = "A warm, local-first voice companion for Linux on top of BlackRiver Launcher's local engines"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "BlackRiver AI" }]
+keywords = ["voice-assistant", "linux", "local-first", "gtk4", "libadwaita", "kokoro", "onnx"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "evdev>=1.7",
+    "kokoro-onnx>=0.4",
+    "numpy>=1.26",
+    "onnxruntime>=1.17",
+    "Pillow>=10",
+    "rapidocr-onnxruntime>=1.2",
+]
+
+[project.scripts]
+riva = "riva.main:main"
+
+[project.urls]
+Homepage = "https://github.com/BlackRiver-AI/Riva"
+Repository = "https://github.com/BlackRiver-AI/Riva"
+Issues = "https://github.com/BlackRiver-AI/Riva/issues"
+
+[tool.setuptools.packages.find]
+include = ["riva*"]
